@@ -1,0 +1,16 @@
+name: 更新最新文章
+on:
+  schedule:
+    - cron: '0 1 * * *'   # 每天台北時間 09:00
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://www.wise-agent.tw/blog/rss.xml"
+          max_post_count: 5
