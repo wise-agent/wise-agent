@@ -26,11 +26,11 @@
 ## 最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- [年底結帳怎麼對？發票、收款、還沒入帳的錢，用一張檢查表在 1 月底前對清楚](https://www.wise-agent.tw/blog/year-end-books-checklist/)
 - [一人公司用 AI Agent，第一件該交出去的事是什麼？用四個條件和一張盤點表挑出來](https://www.wise-agent.tw/blog/first-task-to-hand-to-ai-agent/)
 - [接案報價單範本：該有哪些欄位？怎麼寫才不容易被砍價、被已讀不回](https://www.wise-agent.tw/blog/freelance-quote-template-fields/)
 - [外包或 AI 寫的網站上線前，怎麼檢查會不會外洩客戶資料？我們用資安公司的開源工具實測](https://www.wise-agent.tw/blog/outsourced-code-security-check-before-launch/)
 - [工作室收支表怎麼做？月底 30 分鐘對完帳，年底交給記帳士的資料一次備齊](https://www.wise-agent.tw/blog/studio-monthly-books-excel/)
-- [蝦皮 12/11 新制後，一張訂單實際入帳多少？用官方算法逐項算給你看](https://www.wise-agent.tw/blog/shopee-fee-dec-2026-per-order-net/)
 <!-- BLOG-POST-LIST:END -->
 
 [看全部文章](https://www.wise-agent.tw/blog/)
